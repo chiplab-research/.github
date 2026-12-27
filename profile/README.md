@@ -29,4 +29,4 @@
 
 </details>
 
-<sub>Updated 2026-12-26 from public GitHub records. ChipLab is a Donmakino LLC lab: [chiplab.donmakino.com](https://chiplab.donmakino.com)</sub>
+<sub>Updated 2026-12-27 from public GitHub records. ChipLab is a Donmakino LLC lab: [chiplab.donmakino.com](https://chiplab.donmakino.com)</sub>
